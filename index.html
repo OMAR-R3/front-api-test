@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAIROS - Buscador de Usuarios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Buscador de Usuarios Internos - KAIROS</h1>
+
+    <div class="search-container">
+        <input type="text" id="q" placeholder="Buscar por nombre o apellidos...">
+        
+        <select id="rol">
+            <option value="">Todos los Roles</option>
+            <option value="Admin">Administrador</option>
+            <option value="Staff">Staff</option>
+            <option value="Seguridad">Seguridad</option>
+        </select>
+
+        <div class="actions">
+            <button id="btnBuscar">Buscar</button>
+            <button id="btnLimpiar" class="btn-secondary">Limpiar</button>
+        </div>
+    </div>
+
+    <table id="tablaUsuarios">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre Completo</th>
+                <th>Rol</th>
+                <th>Fecha Registro</th>
+            </tr>
+        </thead>
+        <tbody id="tbodyUsuarios"></tbody>
+    </table>
+
+    <div id="loadingInfo" class="loading">Buscando en Supabase...</div>
+
+    <div class="pagination">
+        <button id="btnPrev">Anterior</button>
+        <span id="pageLabel">Página 1</span>
+        <button id="btnNext">Siguiente</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
